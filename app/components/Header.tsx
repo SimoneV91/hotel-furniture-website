@@ -128,14 +128,12 @@ export default function Header() {
             >
               REFERENZE
             </Link>
-            <a 
-              href="/Documents/Listino prezzi 2027.pdf"
-              target="_blank"
-              rel="noopener noreferrer"
+            <Link 
+              href="/Listino-prezzi-2027"
               className="text-sage-700 hover:text-sage-900 transition-colors font-medium"
             >
               LISTINO PREZZI 2027
-            </a>
+            </Link>
             <Link 
               href="/istruzioni" 
               className="text-sage-700 hover:text-sage-900 transition-colors font-medium"
@@ -213,15 +211,13 @@ export default function Header() {
             >
               REFERENZE
             </Link>
-            <a 
-              href="/Documents/Listino prezzi 2027.pdf"
-              target="_blank"
-              rel="noopener noreferrer"
+            <Link 
+              href="/Listino-prezzi-2027"
               className="block text-sage-700 hover:text-sage-900 hover:bg-sage-50 transition-colors font-medium py-2 px-4 rounded-md"
               onClick={handleLinkClick}
             >
               LISTINO PREZZI 2027
-            </a>
+            </Link>
             <Link 
               href="/istruzioni" 
               className="block text-sage-700 hover:text-sage-900 hover:bg-sage-50 transition-colors font-medium py-2 px-4 rounded-md"

@@ -43,9 +43,7 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
-                <Link href="/Documents/Listino prezzi 2027.pdf"
-                         target="_blank"
-                        className="hover:text-white transition-colors">
+                <Link href="/Listino-prezzi-2027" className="hover:text-white transition-colors">
                   Listino prezzi 2027
                 </Link>
               </li>

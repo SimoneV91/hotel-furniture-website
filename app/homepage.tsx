@@ -56,7 +56,11 @@ export default function Homepage() {
     <main>
       <section className="pt-10 pb-20 bg-white">
         <div className="container mx-auto px-4 sm:px-6 lg:px-">
-          {/* Filter logic */}
+            <h1 className="text-center text-3xl md:text-4xl font-bold text-black mb-8">
+              Mobili per albergo: camere complete direttamente dalla fabbrica
+            </h1>          
+
+{/* Filter logic */}
           {(() => {
             const filteredProjects = projects.filter((project) => {
               if (filter === 'all') return true;
